@@ -13,7 +13,7 @@
 | Commission | 8% per sale | 10% per sale |
 | Platform | UpPromote | Shopify Collabs |
 | Tracking | Affiliate link, 30-day cookie | Your link or code |
-| Audience discount | None | 15% off with your own code |
+| Audience discount | None | 10% off with your own code |
 | Cost to join | Free | Free |
 | Apply | [Affiliate sign-up](https://af.uppromote.com/rkirpi-v8/register) | [Creator application](https://palmaplants.com/pages/collab) |
 
