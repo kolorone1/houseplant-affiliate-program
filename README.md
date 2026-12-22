@@ -55,3 +55,7 @@ Yes.
 ### Who do I contact?
 
 Use the [contact page](https://palmaplants.com/pages/contact).
+
+## Follow Palma Botanical Co.
+
+[Instagram](https://www.instagram.com/palmaplants/) · [TikTok](https://www.tiktok.com/@palmaplants) · [YouTube](https://www.youtube.com/@PalmaPlants) · [Pinterest](https://www.pinterest.com/palmaplantsco/) · [Facebook](https://www.facebook.com/PalmaPlantsCo) · [X](https://x.com/palmaplants) · [Threads](https://www.threads.com/@palma.botanical.co) · [Bluesky](https://bsky.app/profile/palmaplantsco.bsky.social)
